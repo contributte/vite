@@ -24,7 +24,7 @@
     "issues": "https://github.com/contributte/vite/issues"
   },
   "require": {
-    "php": ">=8.2",
+    "php": ">=8.3",
     "nette/application": "^3.0.8",
     "nette/di": "^3.1.8",
     "tracy/tracy": "^2.10.5"
